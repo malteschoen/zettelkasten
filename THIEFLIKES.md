@@ -1,7 +1,7 @@
 | Game | short description | Link 1 | Link 2 | Link 3|
 |---|---|---|---|---|
-| Citadel | TBD | [Inside at Last](https://www.youtube.com/watch?v=QNmK1gTbbhQ) | TBA | TBA |
-| Gloomwood | TBD | [Steam]( | TBA | TBA |
+| Citadel | TBD | [Steam](https://store.steampowered.com/app/4795460/The_Citadel_Project) | [Inside at Last](https://www.youtube.com/watch?v=QNmK1gTbbhQ) | TBA |
+| Gloomwood | TBD | [Steam](https://store.steampowered.com/app/1150760/Gloomwood/)| TBA | TBA |
 | Serpens | TBD | [Steam](https://store.steampowered.com/app/2642850/Serpens_Eternal_Thievery/) | TBA | TBA |
 | Project Shadowglass | TBD | [Steam](https://store.steampowered.com/app/3970690/Project_Shadowglass/) | TBA | TBA |
 | Dark Messiah | TBD | [Steam](https://store.steampowered.com/app/2100/Dark_Messiah_of_Might_Magic/) | TBA | TBA |
@@ -14,4 +14,4 @@
 | Wildfire | TBD | [Steam](https://store.steampowered.com/app/431940/Wildfire/) | TBA | TBA |
 | Neverlooted Dungeon | TBD | [Steam](https://store.steampowered.com/app/1171980/Neverlooted_Dungeon/) | TBA | TBA |
 | Blackhill Keep | TBD | [Steam](https://store.steampowered.com/app/3598680/Blackhill_Keep_Heir_of_the_Night/) |TBA | TBA |
-| NN | TBD | [Bluesky](https://bsky.app/profile/did:plc:m3lctlfeptlse67jbkqylwxy) | TBA | TBA |
+| Nameless Game| TBD | TBA | TBA | [Bluesky](https://bsky.app/profile/did:plc:m3lctlfeptlse67jbkqylwxy) |
